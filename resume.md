@@ -15,7 +15,11 @@ Experienced software engineering manager with hands on technical experience.
 ![Scottsdale, AZ | Remote](https://img.shields.io/badge/Scottsdale%2C_AZ-Remote-gray?color=green) ![FinTech](https://img.shields.io/badge/FinTech-gray)
 
 **December 2025 - Current**
-- Managing a distributed engineering team supporting business loan funding and servicing (4 direct reports)
+
+- Managing a distributed engineering team supporting several domains for business lender with over $5B in capital lent (6 direct reports)
+  - Loan Funding
+  - Loan Servicing (Post Closing)
+  - Legal and Compliance
 
 ---
 
@@ -51,7 +55,7 @@ Experienced software engineering manager with hands on technical experience.
 
 **July 2023 - January 2025**
 
-- Managed multiple distributed software engineering teams dedicated to several domains for financial AI robo-advisor managing over 2B in Assets Under Management (8 - 12 direct reports)
+- Managed multiple distributed software engineering teams dedicated to several domains for financial AI robo-advisor managing over $2B in Assets Under Management (8 - 12 direct reports)
 
   - **Stability & Security for Backend/Frontend**
     - Created structured processes and workflows for managing application upgrades (`ruby`, `gems`, `nodejs`, `npm`, `iOS SDK`, `Android SDK`)
