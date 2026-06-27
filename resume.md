@@ -16,10 +16,18 @@ Experienced software engineering manager with hands on technical experience.
 
 **December 2025 - Current**
 
-- Managing a distributed engineering team supporting several domains for business lender with over $5B in capital lent (6 direct reports)
-  - Loan Funding
-  - Loan Servicing (Post Closing)
-  - Legal and Compliance
+- Managing remote-first distributed engineering teams that support several domains for a direct lender with over $5B in capital lent to small and medium-sized businesses (8 direct reports)
+- Ensuring continuity and expansion for business critical domains primarily working with Accounting, Finance, and Legal teams
+  - Loan Funding (Wires and ACH)
+  - Loan Servicing (Borrower Payments)
+  - Legal and Compliance (Disclosures, Contracts, Write-offs)
+  - Accounting and Finance Operations (Loan Purchasing, Partner and Broker Commissions)
+
+#### Technologies used
+- **Backend**: `C#` (`csharp`), `.NET` (`dotnet`/`core`), `ASP.NET` (`aspnetcore`), `EntityFrameworkCore` (`efcore`), `Microsoft SQL Server`
+- **Infrastructure**: `Azure`, `NewRelic`, `git`
+- **Frontend**: `javaScript`, `TypeScript`, `Angular`, `Angular Material`
+- **AI**: `cursor`, `claude`, `GitHub Copilot`
 
 ---
 
@@ -47,6 +55,7 @@ Experienced software engineering manager with hands on technical experience.
 - **Backend**: `Ruby`, `Ruby on Rails`, `Sidekiq`, `Rspec`, `PostgreSQL`
 - **Infrastructure**: `AWS`, `BitBucket`, `Scout`, `Rollbar`, `docker`, `git`
 - **Frontend**: `javaScript`, `TypeScript`, `React`, `jest`, `scss`
+- **AI**: `cursor`, `GitHub Copilot`
 
 ---
 
@@ -86,6 +95,7 @@ Experienced software engineering manager with hands on technical experience.
 - **Data**: `Python`, `SQL`, `BigQuery`, `AirFlow`, `Cloud Composer`
 - **Frontend**: `javaScript`, `React`, `WebDriverIO`
 - **Mobile**: `iOS`, `Android`, `React Native`
+- **AI**: `GitHub Copilot`
 
 ---
 
