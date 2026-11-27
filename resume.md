@@ -1,5 +1,5 @@
 # Sarah Ridge
-![Engineering Manager](https://img.shields.io/badge/Engineering_Manager-gray) ![Phoenix, AZ](https://img.shields.io/badge/Phoenix%2C_AZ-green)
+![Engineering Manager](https://img.shields.io/badge/Engineering_Manager-gray) ![New York, NY](https://img.shields.io/badge/New_York%2C_NY-green)
 
 Experienced software engineering manager with hands on technical experience.
 
@@ -12,12 +12,12 @@ Experienced software engineering manager with hands on technical experience.
 ## Experience
 
 ### Engineering Manager at Fora Financial
-![Scottsdale, AZ | Remote](https://img.shields.io/badge/Scottsdale%2C_AZ-Remote-gray?color=green) ![FinTech](https://img.shields.io/badge/FinTech-gray)
+![New York, NY | Remote](https://img.shields.io/badge/New_York%2C_NY-Remote-gray?color=green) ![FinTech](https://img.shields.io/badge/FinTech-gray)
 
 **December 2025 - Current**
 
 - Managing remote-first distributed engineering teams that support several domains for a direct lender with over $5B in capital lent to small and medium-sized businesses (8 direct reports)
-- Ensuring continuity and expansion for business critical domains primarily working with Accounting, Finance, and Legal teams
+- Own engineering efforts for business critical domains primarily working with Accounting, Finance, and Legal teams
   - Loan Funding (Wires and ACH)
   - Loan Servicing (Borrower Payments)
   - Legal and Compliance (Disclosures, Contracts, Write-offs)
